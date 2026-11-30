@@ -9,7 +9,7 @@ on:
 env:
   NOTEBOOKS_DIR: examples
   OUTPUT_DIR: examples
-  RENDER_FORMAT: html,pdf
+  RENDER_FORMAT: pdf
 
 jobs:
   quarto-render:
