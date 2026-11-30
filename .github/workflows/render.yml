@@ -8,7 +8,7 @@ on:
 
 env:
   NOTEBOOKS_DIR: examples
-  OUTPUT_DIR: _site
+  OUTPUT_DIR: examples
   RENDER_FORMAT: html,pdf
 
 jobs:
