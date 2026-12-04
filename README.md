@@ -3,9 +3,9 @@ Zachęcam do zapoznania się z materiałami z folderu `introduction` oraz `brown
 
 Pint: Analiza wymiarowa [PySDM/tutorial](https://github.com/open-atmos/PySDM/blob/main/examples/PySDM_examples/tutorials/dimensional_analysis.ipynb)
 
-Zasady raportów w pliku o tej samej nazwie: https://github.com/AgnieszkaZaba/Procesy-transportu/blob/main/zasady-raportow.pdf
+Zasady raportów w pliku o tej samej nazwie: https://github.com/AgnieszkaZaba/Procesy-transportu/blob/main/docs/zasady-raportow.pdf
 
-Porady dotyczące użycia [Quarto](https://quarto.org): https://github.com/AgnieszkaZaba/Procesy-transportu/blob/main/tips-quarto.md
+Porady dotyczące użycia [Quarto](https://quarto.org): https://github.com/AgnieszkaZaba/Procesy-transportu/blob/main/docs/tips-quarto.md
 
 
 
