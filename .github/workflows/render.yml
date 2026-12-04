@@ -1,4 +1,4 @@
-name: Execute and render Examples
+name: Execute and render Slides
 
 on:
   push:
@@ -7,9 +7,9 @@ on:
     branches: [ main ]
 
 env:
-  NOTEBOOKS_DIR: examples
-  OUTPUT_DIR: _site
-  RENDER_FORMAT: html,pdf
+  NOTEBOOKS_DIR: slides.ipynb
+  OUTPUT_DIR: rendered
+  RENDER_FORMAT: html
 
 jobs:
   quarto-render:
@@ -53,5 +53,6 @@ jobs:
       - name: Upload generated files
         uses: actions/upload-artifact@v4
         with:
-          name: rendered-notebooks
-          path: ${{ env.OUTPUT_DIR }}
+          name: rendered-files
+          path: ${{ env.OUTPUT_DIR }}/
+          if-no-files-found: error
