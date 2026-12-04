@@ -6,11 +6,6 @@ on:
   pull_request:
     branches: [ main ]
 
-env:
-  NOTEBOOKS_DIR: slides.ipynb
-  OUTPUT_DIR: rendered
-  RENDER_FORMAT: html
-
 jobs:
   quarto-render:
     runs-on: ubuntu-latest
@@ -45,14 +40,12 @@ jobs:
 
       - name: Render notebooks
         run: |
-          quarto render "$NOTEBOOKS_DIR" \
-          --to "$RENDER_FORMAT" \
-          --execute \
-          --output-dir "$OUTPUT_DIR"
+          quarto render "examples/advection-diffusion.ipynb" \
+          --to pdf \
+          --execute 
 
       - name: Upload generated files
         uses: actions/upload-artifact@v4
         with:
-          name: rendered-files
-          path: ${{ env.OUTPUT_DIR }}/
-          if-no-files-found: error
+          name: rendered-notebooks
+          path: "examples/advection-diffusion.pdf"
