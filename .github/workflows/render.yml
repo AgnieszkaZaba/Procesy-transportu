@@ -1,4 +1,4 @@
-name: Execute and render Examples
+name: Execute and render Slides
 
 on:
   push:
